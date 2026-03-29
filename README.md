@@ -20,7 +20,7 @@ This project uses computer vision to detect and count objects in real time using
 ## ⚙️ Setup Instructions
 
 1. Clone the repository:
-   git clone <your-repo-link>
+   git clone <https://github.com/sagarsinghrajput0226/byop_project_23bai10299.git>
 
 2. Navigate to folder:
    cd BYOP_Object_Detection
